@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Приложения, которых нет в App Store — снова на iPhone</title>
+<meta name="description" content="Сбер, Т-Банк, Авито, ChatGPT и ещё 50+ приложений снова на твоём iPhone. Без смены региона и без входа в твой Apple ID.">
+<meta name="theme-color" content="#5414e6">
+<!-- PIXEL: датасет «BackApp» в портфолио KO kolpos market — вписать id после создания -->
+<script>
+  var PIXEL_ID = ""; // BackApp, кабинет Kokol Poss (ONLY3)
+  if (PIXEL_ID) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', PIXEL_ID); fbq('track', 'PageView');
+  }
+</script>
+<style>
+@font-face{font-family:"Geologica";src:url("fonts/Geologica-Variable.ttf") format("truetype");font-weight:100 900;font-display:swap}
+:root{--p:#5414e6;--pd:#4310c2;--ps:#f3effe;--ink:#111114;--text:#55555a;--ln:#efeff1;--ok:#16a34a;--bg:#fbfbfc}
+*{margin:0;padding:0;box-sizing:border-box}
+body{min-height:100svh;font-family:"Geologica",-apple-system,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;
+  background:var(--bg) radial-gradient(circle,#ececf0 1.2px,transparent 1.5px) 0 0/20px 20px}
+main{max-width:460px;margin:0 auto;padding:18px 16px 28px;display:flex;flex-direction:column;gap:16px}
+.logo{height:28px;width:auto;align-self:flex-start}
+h1{font-size:34px;line-height:1.08;font-weight:800;letter-spacing:-1px}
+h1 b{color:var(--p)}
+.lead{font-size:18px;line-height:1.4;color:var(--text);font-weight:500}
+.icons{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:16px;border-radius:24px;background:var(--pd)}
+.icons img{width:100%;aspect-ratio:1;border-radius:22%;display:block}
+.cta{display:flex;align-items:center;justify-content:center;min-height:62px;border-radius:18px;text-decoration:none;
+  background:var(--p);color:#fff;font-size:20px;font-weight:700;box-shadow:0 10px 30px rgba(84,20,230,.25)}
+.cta:active{transform:scale(.98)}
+.promo{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px 12px 16px;border-radius:16px;background:var(--ps);border:0;font:inherit;color:var(--p);cursor:pointer;text-align:left}
+.promo .p1{font-size:14px;font-weight:600;color:var(--text)}
+.promo .p2{font-size:22px;font-weight:800;letter-spacing:1px}
+.promo .copy{flex:none;font-size:14px;font-weight:700;padding:9px 12px;border-radius:12px;background:#fff}
+.facts{display:grid;gap:10px}
+.fact{display:flex;gap:14px;align-items:center;padding:13px 14px;border-radius:16px;background:#fff;box-shadow:0 0 0 1.5px var(--ln) inset}
+.fact b{flex:none;min-width:70px;padding:7px 8px;border-radius:11px;background:var(--ps);color:var(--p);font-size:15px;text-align:center}
+.fact span{font-size:16px;font-weight:500;line-height:1.35}
+.note{font-size:14px;color:var(--text);text-align:center;line-height:1.4}
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="img/logo.webp" alt="back app" width="480" height="94">
+  <h1>Верни приложения, которых нет в&nbsp;App&nbsp;Store</h1>
+  <p class="lead">Сбер, Т-Банк, Авито, ChatGPT и ещё 50+ приложений <b>снова на твоём iPhone</b>.</p>
+  <div class="icons">
+    <img src="img/sber.webp" alt="Сбербанк"><img src="img/tbank.webp" alt="Т-Банк"><img src="img/avito.webp" alt="Авито"><img src="img/chatgpt.webp" alt="ChatGPT">
+    <img src="img/alfa.webp" alt="Альфа-Банк"><img src="img/vtb.webp" alt="ВТБ"><img src="img/gosuslugi.webp" alt="Госуслуги"><img src="img/vk.webp" alt="ВКонтакте">
+  </div>
+  <a class="cta" id="go" href="https://back-app.ru/?ad=3&amp;promo=WELCOME20">Выбрать приложения →</a>
+  <button class="promo" id="promo" type="button">
+    <span><span class="p1">Промокод на скидку</span><br><span class="p2">WELCOME20</span></span>
+    <span class="copy" id="copyLabel">Скопировать</span>
+  </button>
+  <div class="facts">
+    <div class="fact"><b>790 ₽</b><span>за приложение, любые пять — 1&nbsp;990&nbsp;₽</span></div>
+    <div class="fact"><b>Регион</b><span>менять не нужно: в твой Apple ID не входим, фото и контакты остаются твоими</span></div>
+    <div class="fact"><b>10 мин</b><span>установка прямо с iPhone, без компьютера, по инструкции с картинками</span></div>
+  </div>
+  <p class="note">Только для iPhone. Если что-то не получится — поддержка отвечает в чате на сайте.</p>
+</main>
+<script>
+  var go = document.getElementById('go');
+  go.addEventListener('click', function (e) {
+    if (window.fbq) {
+      e.preventDefault();
+      fbq('track', 'Contact');
+      setTimeout(function () { location.href = go.href; }, 350);
+    }
+  });
+  document.getElementById('promo').addEventListener('click', function () {
+    var lab = document.getElementById('copyLabel');
+    var done = function () { lab.textContent = 'Скопировано ✓'; };
+    try { navigator.clipboard.writeText('WELCOME20').then(done, done); } catch (err) { done(); }
+  });
+</script>
+</body>
+</html>
